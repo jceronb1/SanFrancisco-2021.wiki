@@ -7,7 +7,6 @@ Geraldine Gómez
 <br>
 Christian Mesa
 <br>
-Santiago Romero
 <br>
 Santiago Romero Pineda
 <br>
