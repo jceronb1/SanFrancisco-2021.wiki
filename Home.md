@@ -7,7 +7,17 @@ Geraldine Gómez
 <br>
 Christian Mesa
 <br>
-Santiago Romero 
+Santiago Romero
+<br>
+Santiago Romero Pineda
+<br>
+<br>
+Nacido el 17 de enero del año 1999 en Bogotá, Colombia. Estudió en el Colegio Americano de Bogotá. Actualmente está cursando su 8vo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana. Además, se enfoca en los sistemas de información y en el desarrollo de software.
+<br>
+<br>
+
+
+
 
 ## Trucker
 
