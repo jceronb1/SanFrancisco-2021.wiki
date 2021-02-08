@@ -1,4 +1,4 @@
-# Somos San Francisco
+# San Francisco
 ## Nuestro Equipo
 
 Omar Espinel
