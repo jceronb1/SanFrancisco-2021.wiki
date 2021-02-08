@@ -3,6 +3,8 @@
 ## Nuestro Equipo
 
 
-
-Geraldine Gómez 
+Omar Espinel
+Geraldine Gómez
+Christian Mesa
+Santiago Romero 
 
