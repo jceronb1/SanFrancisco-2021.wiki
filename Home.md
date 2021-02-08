@@ -7,7 +7,7 @@
 Estudiante de ingenieria de sistemas y de Ingenieria en electrónica, de la Pontificia Universidad Javeriana nacido en la ciudad de Bogota, con énfasis en sistemas digitales y comunicaciones especializandose en diseño  de sistemas digitales a la medida y desarrollo.
 <br>
 **Geraldine Gómez**
-<div style="width:40%;">![](https://github.com/jceronb1/SanFrancisco-2021/blob/main/img/foto_de_perfil.jpg)</div>
+![](https://github.com/jceronb1/SanFrancisco-2021/blob/main/img/foto_de_perfil.jpg)
 <br>
 Nacido el 16 de abril de 1999. Estudiante de décimo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, sus énfasis se relación con la construcción de software y el desarrollo de sistemas inteligentes.
 <br>
@@ -16,6 +16,8 @@ Nacido el 16 de abril de 1999. Estudiante de décimo semestre de Ingeniería de 
 <br>
 **Santiago Romero Pineda**
 <br>
+![](https://github.com/jceronb1/SanFrancisco-2021/blob/main/img/foto_santiago_romero.jpeg)
+
 <br>
 Nacido el 17 de enero del año 1999 en Bogotá, Colombia. Estudió en el Colegio Americano de Bogotá. Actualmente está cursando su 8vo semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana. Además, se enfoca en los sistemas de información y en el desarrollo de software.
 <br>
