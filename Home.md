@@ -3,8 +3,8 @@
 
 Omar Espinel
 <br>
-**Geraldine Gómez**
 <br>
+**Geraldine Gómez**
 <br>
 Nacido el 16 de abril de 1999. Estudiante de décimo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, sus énfasis se relación con la construcción de software y el desarrollo de sistemas inteligentes.
 <br>
