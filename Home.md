@@ -15,7 +15,8 @@ Trucker es una aplicación móvil para conductores o transportadores, que permit
 
 <h2>Card</h2>
 
-<div class="card">
+<div class="card" style="width:100%; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;width: 40%; padding: 2px 16px">
   <img src="img_avatar.png" alt="Avatar" style="width:100%; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
   transition: 0.3s;width: 40%; padding: 2px 16px">
   <div class="container">
