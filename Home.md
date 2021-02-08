@@ -1,10 +1,3 @@
-<head>
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-<\head>
-<body>
 # Somos San Francisco
 ## Nuestro Equipo
 
@@ -23,6 +16,9 @@ Geraldine Gómez
 <\div>
 <br>
 Christian Mesa
+
+
+
 <br>
 Santiago Romero 
 
@@ -30,3 +26,30 @@ Santiago Romero
 
 Trucker es una aplicación móvil para conductores o transportadores, que permite monitorear sus signos vitales, para así alertarlos en dado caso de que sufran anormalidades o se queden dormidos. En esta también es posible programar viajes, visualizar el tiempo restante del mismo y llamar a emergencias si es necesario.
 </body>
+
+
+<style>
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  width: 40%;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.container {
+  padding: 2px 16px;
+}
+</style>
+<h2>Card</h2>
+
+<div class="card">
+  <img src="img_avatar.png" alt="Avatar" style="width:100%">
+  <div class="container">
+    <h4><b>John Doe</b></h4> 
+    <p>Architect & Engineer</p> 
+  </div>
+</div>
+
