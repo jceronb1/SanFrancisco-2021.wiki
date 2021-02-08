@@ -8,6 +8,7 @@ Estudiante de ingenieria de sistemas y de Ingenieria en electrónica, de la Pont
 <br>
 **Geraldine Gómez**
 <br>
+<br>
 Nacido el 16 de abril de 1999. Estudiante de décimo semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, sus énfasis se relación con la construcción de software y el desarrollo de sistemas inteligentes.
 <br>
 <br>
