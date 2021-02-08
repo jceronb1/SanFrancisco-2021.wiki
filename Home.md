@@ -6,6 +6,7 @@
 <br>
 Estudiante de ingenieria de sistemas y de Ingenieria en electrónica, de la Pontificia Universidad Javeriana nacido en la ciudad de Bogota, con énfasis en sistemas digitales y comunicaciones especializandose en diseño  de sistemas digitales a la medida y desarrollo.
 <br>
+<br>
 **Geraldine Gómez**
 <br>
 <br>
