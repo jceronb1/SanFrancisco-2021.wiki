@@ -1,0 +1,1 @@
+![Diagrama de Casos de Uso](https://github.com/jceronb1/SanFrancisco-2021/blob/main/Mockups/Trucker.pdf)
