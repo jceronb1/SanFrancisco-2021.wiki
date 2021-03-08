@@ -1,1 +1,1 @@
-![Diagrama de Clases](https://github.com/jceronb1/SanFrancisco-2021/blob/main/img/Diagram_Clases_Trucker.jpg)
+![Diagrama de Clases](https://github.com/jceronb1/SanFrancisco-2021/blob/main/img/D_Clases_Trucker.jpg)
