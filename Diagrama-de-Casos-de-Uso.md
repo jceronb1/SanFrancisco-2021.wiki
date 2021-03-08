@@ -1,1 +1,1 @@
-![Diagrama de Casos de Uso](https://github.com/jceronb1/SanFrancisco-2021/blob/main/img/CU_Trucker.jpg)
+![Diagrama de Casos de Uso](https://github.com/jceronb1/SanFrancisco-2021/blob/main/img/Cu_Trucker.jpg)
