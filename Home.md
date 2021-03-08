@@ -4,7 +4,9 @@
 **Omar Espinel**
 <br>
 <br>
-<img src="https://avatars.githubusercontent.com/u/47168924?s=400&u=9fcc8a4e7257475d814a15027516583ca80009e4&v=4" alt="Omar" width="400" height="370">
+<img src="https://avatars.githubusercontent.com/u/47168924?s=400&u=9fcc8a4e7257475d814a15027516583ca80009e4&v=4" alt="Omar">
+<br>
+<br>
 Estudiante de ingenieria de sistemas y de Ingenieria en electrónica, de la Pontificia Universidad Javeriana nacido en la ciudad de Bogota, con énfasis en sistemas digitales y comunicaciones especializandose en diseño  de sistemas digitales a la medida y desarrollo.
 <br>
 <br>
